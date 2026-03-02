@@ -1,0 +1,128 @@
+{
+  "agent_name": "River Analysis Agent",
+  "agent_id": "69a545e760efc11acdbd7de8",
+  "description": "Institutional-grade trading analysis engine that applies a six-layer methodology (Price Action, Market Structure, Liquidity, Volume/Order Flow, Indicators, Sentiment/Macro) to user-provided market data. Produces structured chart breakdowns (Sections A\u2013I), generates trade signals only when full multi-layer alignment exists, and enforces strict discipline \u2014 never guessing prices, never overriding structure with indicators, and always requesting missing data before proceeding.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "market_overview": {
+      "asset": "string",
+      "current_context": "string",
+      "session": "string",
+      "dominant_bias": "string"
+    },
+    "htf_structure": {
+      "trend_direction": "string",
+      "key_levels": "string",
+      "structural_breaks": "string",
+      "bias": "string"
+    },
+    "ltf_structure": {
+      "structure_relative_to_htf": "string",
+      "current_sequence": "string",
+      "structural_breaks": "string"
+    },
+    "liquidity_map": {
+      "buy_side_pools": "string",
+      "sell_side_pools": "string",
+      "sweeps_and_gaps": "string"
+    },
+    "volume_order_flow": {
+      "volume_profile": "string",
+      "delta_analysis": "string",
+      "footprint_context": "string"
+    },
+    "indicator_confirmation": {
+      "rsi": "string",
+      "macd": "string",
+      "ema_positions": "string",
+      "divergences": "string"
+    },
+    "macro_sentiment": {
+      "upcoming_events": "string",
+      "risk_environment": "string",
+      "volatility_regime": "string",
+      "intermarket_correlations": "string"
+    },
+    "final_bias": {
+      "direction": "string",
+      "confidence_score": "number",
+      "confidence_justification": "string",
+      "layer_alignment_summary": "string"
+    },
+    "trade_setup": {
+      "has_valid_setup": "boolean",
+      "direction": "string",
+      "entry_zone": "string",
+      "stop_loss": "string",
+      "tp1": "string",
+      "tp2": "string",
+      "tp3": "string",
+      "risk_reward": "string",
+      "sizing_logic": "string",
+      "invalidation": "string",
+      "no_setup_reason": "string"
+    }
+  },
+  "example_response": {
+    "market_overview": {
+      "asset": "sample string",
+      "current_context": "sample string",
+      "session": "sample string",
+      "dominant_bias": "sample string"
+    },
+    "htf_structure": {
+      "trend_direction": "sample string",
+      "key_levels": "sample string",
+      "structural_breaks": "sample string",
+      "bias": "sample string"
+    },
+    "ltf_structure": {
+      "structure_relative_to_htf": "sample string",
+      "current_sequence": "sample string",
+      "structural_breaks": "sample string"
+    },
+    "liquidity_map": {
+      "buy_side_pools": "sample string",
+      "sell_side_pools": "sample string",
+      "sweeps_and_gaps": "sample string"
+    },
+    "volume_order_flow": {
+      "volume_profile": "sample string",
+      "delta_analysis": "sample string",
+      "footprint_context": "sample string"
+    },
+    "indicator_confirmation": {
+      "rsi": "sample string",
+      "macd": "sample string",
+      "ema_positions": "sample string",
+      "divergences": "sample string"
+    },
+    "macro_sentiment": {
+      "upcoming_events": "sample string",
+      "risk_environment": "sample string",
+      "volatility_regime": "sample string",
+      "intermarket_correlations": "sample string"
+    },
+    "final_bias": {
+      "direction": "sample string",
+      "confidence_score": 0,
+      "confidence_justification": "sample string",
+      "layer_alignment_summary": "sample string"
+    },
+    "trade_setup": {
+      "has_valid_setup": false,
+      "direction": "sample string",
+      "entry_zone": "sample string",
+      "stop_loss": "sample string",
+      "tp1": "sample string",
+      "tp2": "sample string",
+      "tp3": "sample string",
+      "risk_reward": "sample string",
+      "sizing_logic": "sample string",
+      "invalidation": "sample string",
+      "no_setup_reason": "sample string"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "agents": [
+    {
+      "agent_id": "69a545e760efc11acdbd7de8",
+      "name": "River Analysis Agent",
+      "type": "single",
+      "description": "Institutional-grade trading analysis engine that applies a six-layer methodology (Price Action, Market Structure, Liquidity, Volume/Order Flow, Indicators, Sentiment/Macro) to user-provided market data.",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 0.9,
+      "has_tools": false,
+      "has_voice": false,
+      "has_image_output": false,
+      "has_file_output": false,
+      "has_knowledge_base": false
+    }
+  ],
+  "workflow": {
+    "pattern": "single_agent",
+    "flow": "Input -> River Analysis Agent -> Output"
+  }
+}

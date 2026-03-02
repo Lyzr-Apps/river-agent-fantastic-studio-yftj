@@ -1,0 +1,117 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "name": "AgentResponse",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "market_overview": {
+          "type": "object",
+          "properties": {
+            "asset": { "type": "string" },
+            "current_context": { "type": "string" },
+            "session": { "type": "string" },
+            "dominant_bias": { "type": "string" }
+          },
+          "required": ["asset", "current_context", "session", "dominant_bias"],
+          "additionalProperties": false
+        },
+        "htf_structure": {
+          "type": "object",
+          "properties": {
+            "trend_direction": { "type": "string" },
+            "key_levels": { "type": "string" },
+            "structural_breaks": { "type": "string" },
+            "bias": { "type": "string" }
+          },
+          "required": ["trend_direction", "key_levels", "structural_breaks", "bias"],
+          "additionalProperties": false
+        },
+        "ltf_structure": {
+          "type": "object",
+          "properties": {
+            "structure_relative_to_htf": { "type": "string" },
+            "current_sequence": { "type": "string" },
+            "structural_breaks": { "type": "string" }
+          },
+          "required": ["structure_relative_to_htf", "current_sequence", "structural_breaks"],
+          "additionalProperties": false
+        },
+        "liquidity_map": {
+          "type": "object",
+          "properties": {
+            "buy_side_pools": { "type": "string" },
+            "sell_side_pools": { "type": "string" },
+            "sweeps_and_gaps": { "type": "string" }
+          },
+          "required": ["buy_side_pools", "sell_side_pools", "sweeps_and_gaps"],
+          "additionalProperties": false
+        },
+        "volume_order_flow": {
+          "type": "object",
+          "properties": {
+            "volume_profile": { "type": "string" },
+            "delta_analysis": { "type": "string" },
+            "footprint_context": { "type": "string" }
+          },
+          "required": ["volume_profile", "delta_analysis", "footprint_context"],
+          "additionalProperties": false
+        },
+        "indicator_confirmation": {
+          "type": "object",
+          "properties": {
+            "rsi": { "type": "string" },
+            "macd": { "type": "string" },
+            "ema_positions": { "type": "string" },
+            "divergences": { "type": "string" }
+          },
+          "required": ["rsi", "macd", "ema_positions", "divergences"],
+          "additionalProperties": false
+        },
+        "macro_sentiment": {
+          "type": "object",
+          "properties": {
+            "upcoming_events": { "type": "string" },
+            "risk_environment": { "type": "string" },
+            "volatility_regime": { "type": "string" },
+            "intermarket_correlations": { "type": "string" }
+          },
+          "required": ["upcoming_events", "risk_environment", "volatility_regime", "intermarket_correlations"],
+          "additionalProperties": false
+        },
+        "final_bias": {
+          "type": "object",
+          "properties": {
+            "direction": { "type": "string" },
+            "confidence_score": { "type": "number" },
+            "confidence_justification": { "type": "string" },
+            "layer_alignment_summary": { "type": "string" }
+          },
+          "required": ["direction", "confidence_score", "confidence_justification", "layer_alignment_summary"],
+          "additionalProperties": false
+        },
+        "trade_setup": {
+          "type": "object",
+          "properties": {
+            "has_valid_setup": { "type": "boolean" },
+            "direction": { "type": "string" },
+            "entry_zone": { "type": "string" },
+            "stop_loss": { "type": "string" },
+            "tp1": { "type": "string" },
+            "tp2": { "type": "string" },
+            "tp3": { "type": "string" },
+            "risk_reward": { "type": "string" },
+            "sizing_logic": { "type": "string" },
+            "invalidation": { "type": "string" },
+            "no_setup_reason": { "type": "string" }
+          },
+          "required": ["has_valid_setup", "direction", "entry_zone", "stop_loss", "tp1", "tp2", "tp3", "risk_reward", "sizing_logic", "invalidation", "no_setup_reason"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["market_overview", "htf_structure", "ltf_structure", "liquidity_map", "volume_order_flow", "indicator_confirmation", "macro_sentiment", "final_bias", "trade_setup"],
+      "additionalProperties": false
+    }
+  }
+}
